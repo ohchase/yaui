@@ -24,6 +24,8 @@ anyhow = { version = "1.0", optional = true }
 
 libc = "0.2"
 ptrace-do = "0.2"
-tracing = "0.1"
-thiserror = "1.0"
 lddtree = "0.5"
+libloading = "0.9"
+
+tracing = "0.1"
+thiserror = "2.0"
